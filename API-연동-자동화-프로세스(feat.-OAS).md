@@ -48,6 +48,8 @@ steps:
 <br />
 
 ## Create Frontend API
+참고파일: https://github.com/team-moeum/checkmate-frontend/blob/main/.github/workflows/oas.yml
+
 ### workflow
 ```yaml
 on:
