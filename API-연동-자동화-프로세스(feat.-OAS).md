@@ -80,9 +80,10 @@ jobs:
 }
 ```
 
-## Goal
-백엔드에서 API 문서 변경사항을 프론트엔드 레포지토리에 PR로 전달
-PR이 머지되면 자동으로 API 클라이언트 코드 생성
+## Workflow
+Backend: API 문서 변경사항을 Frontend 레포지토리에 PR로 전달
+Frontend: API 클라이언트 코드 생성하는 PR 테스트 후 머지
+![mermaid-diagram-2024-12-29-203948](https://github.com/user-attachments/assets/6803a6a0-4699-4722-b93a-084e35a80574)
 
 ## References
 예시 PR: https://github.com/team-moeum/checkmate-frontend/pull/7
