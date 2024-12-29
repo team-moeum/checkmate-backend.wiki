@@ -4,10 +4,6 @@
 ### Target Repository 설정
 ```yaml
 env:
-  TARGET_REPO: team-moeum/checkmate-frontend  # 프론트엔드 레포지토리
-  TARGET_BRANCH: main                         # 대상 브랜치
-  SOURCE_BRANCH: oas-{number}-{attempt}       # 생성될 브랜치
-  API_DOCS_URL: {url}/v3/api-docs             # API URL
   PERSONAL_ACCESS_TOKEN: 
   TARGET_REPO: team-moeum/checkmate-frontend                             # 프론트엔드 레포지토리
   TARGET_BRANCH: main                                                    # 대상 브랜치
