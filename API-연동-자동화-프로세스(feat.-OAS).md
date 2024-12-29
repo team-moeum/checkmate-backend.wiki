@@ -85,4 +85,4 @@ jobs:
 PR이 머지되면 자동으로 API 클라이언트 코드 생성
 
 ## References
-예시 PR: https://github.com/team-moeum/checkmate-frontend/pull/2
+예시 PR: https://github.com/team-moeum/checkmate-frontend/pull/7
