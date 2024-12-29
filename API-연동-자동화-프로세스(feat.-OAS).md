@@ -51,11 +51,22 @@ steps:
 ### workflow
 ```yaml
 on:
-  push:
+  pull_request:
+    types: [opened, synchronize]
     paths:
-      - 'docs/api-doc.json'    # API 문서가 업데이트될 때만 실행
+      - "docs/api-doc.json" # API 문서가 업데이트될 때만 실행
     branches:
       - main
+
+jobs:
+  generate-api:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      ...
+      - name: Generate documentation
+        run: pnpm run generate
+      ...
 ```
 
 ### API 클라이언트 생성 스크립트
